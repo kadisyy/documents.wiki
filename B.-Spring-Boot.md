@@ -1,6 +1,6 @@
 ## spring data 
 
-### spring data jpa
+### spring data jdbc
 
 > Features
 * CRUD operations for simple aggregates with customizable NamingStrategy.
@@ -12,3 +12,15 @@
 * Support for MyBatis queries.
 * Events.
 * JavaConfig based repository configuration by introducing @EnableJdbcRepositories`
+
+### spring data jpa
+
+`@Repository
+public interface UserRepository extends JpaRepository<User,Integer> {
+
+}`
+
+* JavaConfig based repository configuration by introducing @EnableJpaRepositories.
+
+* Spring Data JPA包含了一些内置的Repository，实现了一些常用的方法：findone，findall，save等。
+
