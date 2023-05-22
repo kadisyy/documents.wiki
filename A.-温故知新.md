@@ -55,3 +55,7 @@ HibernateTransactionManager、DataSourceTransactionManager、JtaTransactionManag
 > 分布式事务tcc的实践 
 
 https://developer.aliyun.com/article/1049285 
+
+> 2pc/3pc
+
+2pc只有协调者超时机制；3pc 协调者和参与者都有超时机制；解决2pc中，协调者挂了，参与者一直等待的情况！
