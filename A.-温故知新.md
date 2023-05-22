@@ -50,4 +50,8 @@ HibernateTransactionManager、DataSourceTransactionManager、JtaTransactionManag
 
 3. spring data jpa开启事务  JpaTransactionManager
 
+### 分布式
 
+> 分布式事务tcc的实践 
+
+https://developer.aliyun.com/article/1049285 
