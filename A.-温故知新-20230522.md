@@ -61,13 +61,14 @@ https://developer.aliyun.com/article/1049285
 2pc只有协调者超时机制；3pc 协调者和参与者都有超时机制；解决2pc中，协调者挂了，参与者一直等待的情况！
 
 
-### java
+### Java
 
-> OOM
+> OOM 内存溢出分析 
 
-原因：
+内存溢出的原因：
+
 <img width="300" alt="image" src="https://github.com/kadisyy/documents/assets/22995928/e4c7f75c-f472-4080-96eb-b1e8b6d64483">
 
-解决方法：
+oom解决方法：
 <img width="500" alt="image" src="https://github.com/kadisyy/documents/assets/22995928/62ef10cc-ef0a-46fc-acf3-093f373dbb11">
 
