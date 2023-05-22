@@ -15,12 +15,10 @@
 
 ### spring data jpa
 
-​```
-@Repository
-public interface UserRepository extends JpaRepository<User,Integer> {
+​```@Repository
+public interface UserRepository extends JpaRepository<User,Integer> {}```
 
-}
-​```
+
 
 * JavaConfig based repository configuration by introducing @EnableJpaRepositories.
 
