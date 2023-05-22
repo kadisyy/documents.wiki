@@ -73,3 +73,7 @@ oom解决方法：
 
 <img width="500" alt="image" src="https://github.com/kadisyy/documents/assets/22995928/62ef10cc-ef0a-46fc-acf3-093f373dbb11">
 
+
+gcroot: 
+
+<img width="600" alt="image" src="https://github.com/kadisyy/documents/assets/22995928/8af8b5f7-229f-467d-988d-a2cedd8b7d59">
