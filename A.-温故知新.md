@@ -77,3 +77,11 @@ oom解决方法：
 gcroot: 
 
 <img width="600" alt="image" src="https://github.com/kadisyy/documents/assets/22995928/8af8b5f7-229f-467d-988d-a2cedd8b7d59">
+
+
+### APM系统
+
+Application Performance Managent
+#### skywalking
+
+https://blog.csdn.net/weixin_45340300/article/details/128662377
