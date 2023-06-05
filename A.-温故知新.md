@@ -85,3 +85,9 @@ Application Performance Managent
 #### skywalking
 
 https://blog.csdn.net/weixin_45340300/article/details/128662377
+
+### rpc
+
+分布式RPC框架dubbo、motan、rpcx、gRPC、thrift简介与性能比较
+
+https://blog.csdn.net/asdcls/article/details/121661651?utm_medium=distribute.pc_relevant.none-task-blog-2~default~baidujs_baidulandingword~default-0-121661651-blog-119213343.235^v36^pc_relevant_default_base3&spm=1001.2101.3001.4242.1&utm_relevant_index=1
