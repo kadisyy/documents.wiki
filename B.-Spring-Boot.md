@@ -1,3 +1,15 @@
+## spring
+
+
+### bean构造步骤
+
+<img width="1000" alt="image" src="https://github.com/kadisyy/documents/assets/22995928/8f27f266-a376-4fd1-853e-828e33104b80">
+
+* beanpostprocessor 实例化干预
+* 属性填充
+* 初始化 InitilalizingBean 属性赋值 或者校验
+* beanpostprocessor 例如aop
+
 ## spring data 
 
 ### spring data jdbc
